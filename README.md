@@ -2,23 +2,24 @@
 
 ```python
 print("hello, world! i'm letícia :)")
+print("you can call me 'let'")
 ```
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=A78BFA&center=true&vCenter=true&width=435&lines=Computer+Science+Student;Computational+Genomics+Researcher;Deep+Learning+Researcher;Full-stack+Developer;Software+Engeneering;Computer+Vision;Always+learning+something+new+%F0%9F%9A%80)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=A78BFA&center=true&vCenter=true&width=435&lines=Computer+Science+Student;Automation+Agents;Computational+Genomics+Researcher;Deep+Learning+Researcher;Full-stack+Developer;Software+Engeneering;Computer+Vision;Python+PRO+Tutor+%F0%9F%9A%80)](https://git.io/typing-svg)
 
 </div>
 
 ---
 ### print("hello, world!")
  
-hey, there, i'm **letícia**, a computer science undergraduate; i'm currently researching computational methods for tackling *viral dark matter* — viral sequences that don't match anything in known databases.
+hey, there, i'm **letícia**, a computer science undergraduate; i'm currently researching deep learning methods for tackling *viral dark matter* (viral sequences that don't match anything in known databases)
  
-- 🧬 researching **computational genomics** and **viral metagenomics**
+- 🧬 researching **computational genomics** and **automation agents**
 - 📄 working on classification methods for divergent viral sequences in metagenomic data
 - 📊 interested in **data analysis** and **algorithms**
-- 🤖 exploring **ai agents** and **machine learning**
-- 🌟 python pro + cg1&2 (prm) at kodland brazil
-- 🌐 languages: portuguese (native) · english (advanced) · spanish (basic)
+- 🤖 exploring **ai agents** and **machine and deep learning**
+- 🌟 kodland brazil
+- 🌐 languages: portuguese · english · spanish · french · korean
 ---
  
 ### 🛠️ tech stack
